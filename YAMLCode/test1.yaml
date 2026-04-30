@@ -1,0 +1,30 @@
+# Comment for adding in YAML file
+
+microservice:  #Here is a an object representing a microservice which has three properties: name, description, and version.
+  name: user-authentication
+  description: A microservice for handling user authentication
+  version: 1.0.0
+
+microservices:  #Here is an array of microservices, each with its own properties.
+  - name: user-authentication
+    description: A microservice for handling user authentication
+    version: 1.0.0
+    deployed: true
+  - name: payment-processing
+    description: A microservice for processing payments
+    version: [1.2.0, 1.3.0] # List of versions
+    deployed: yes
+  - name: shopping-cart
+    description: A microservice for managing the shopping cart
+    version: # List inside list. List of versions
+     - 1.5.2
+     - 1.6.0
+     - 2.0.0
+    deployed: false
+
+
+
+
+
+
+

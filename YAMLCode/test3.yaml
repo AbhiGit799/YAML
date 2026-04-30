@@ -1,0 +1,16 @@
+# This is a YAML file with a multiline string.
+# Multiline strings in YAML can be defined using the pipe (|) character.
+
+
+multilineString: |
+  This is a multiline string.
+  It preserves line breaks and indentation.
+  You can write as many lines as you want.
+
+# Single-line string example
+singleLineString: "This is a single-line string."
+
+# Another example of a multiline string using the greater-than (>) character.
+multilineStringWithNewlines: >
+  This is another multiline string.
+  It includes blank lines to demonstrate how they are preserved.

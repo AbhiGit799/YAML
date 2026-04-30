@@ -1,0 +1,18 @@
+# Components in yaml file
+
+---
+  name: component1
+  description: This is the first component.
+  version: 1.0.0
+
+---
+  name: component2
+  description: This is the second component.
+  version: 2.0.0
+
+---
+  name: component3
+  description: This is the third component.
+  version: 3.0.0
+
+

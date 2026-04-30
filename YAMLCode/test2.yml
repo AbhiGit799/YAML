@@ -1,0 +1,24 @@
+# After colon we need to give space otherwise it will give error
+# key: value
+# metedata = object which contains name and labels.
+# labels = object which contains key and value pair
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+  labels:
+    app:nginx
+specification:
+  containers:
+    - name: nginx
+      image: nginx:latest
+      ports:
+        - containerPort: 80
+      volumeMounts:
+        - name: nginx-volume
+          mountPath: /usr/share/nginx/html
+    - name: sidecar-container
+      image: curlimages/curl:latest
+      command: ["curl", "-s", "http://localhost:80"]
+      args: ["-v", "-L", "http://localhost:80"]

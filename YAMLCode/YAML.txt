@@ -1,0 +1,91 @@
+
+
+YAML 
+
+Is a Data Serialization
+
+YAML is easy
+In YAML we can add comments
+
+
+
+
+Drawback of JSON
+================
+Strictly speaking, JSON does not support comments. According to the official JSON specification (RFC 8259), 
+the format is intended only for data representation and does not include syntax for annotations.
+
+
+YAML
+1) Key Value Pair
+2)  How to write list in YAML 
+Key:
+    -value1
+    -value2
+    -value3
+tools:
+     -K8S
+     -Docker
+     -Ansible
+3) How to write list + Dictionary together in YAML
+Server:
+     name: demo
+     ports:
+          -80
+          -8080
+          -9091
+
+VSCode --> YAML Extension + GitHubCopilot
+
+Start with 3 Hypen at beginning of the file
+
+---
+
+===============================================================================================================
+
+YAML is a data serialization language.
+
+Ex = YAML,XML,JSON
+
+What is a serialization language?
+-Standard format to transfer data.
+
+.yaml or .yml
+
+YAML is superset of JSON.
+
+Any valid JSON file is also a valid YAML File.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

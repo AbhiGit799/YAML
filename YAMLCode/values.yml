@@ -1,0 +1,14 @@
+# In YAML files, you can use the {{ .Values }} syntax to reference values defined in a separate values file. 
+# This allows you to easily manage and customize your configurations without hardcoding values directly into your YAML files.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Values.service.name }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: {{ .Values.service.targetPort }}
+  selector:
+    app: {{ .Values.app.name }}
